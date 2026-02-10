@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000000;
+}
+
+p {
+    font-size: 12px;
+    line-height: 8px;
+    text-align: center;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background: url(4.jpg) no-repeat center;
+    
+    background-attachment: fixed;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: rgba(114, 114, 223, 0);
+
+    animation: slowZoom 15s infinite alternate ease-in-out;
+}
+
+@keyframes slowZoom {
+    0% { background-size: 90%; }
+    100% { background-size: 150%; }
+}
